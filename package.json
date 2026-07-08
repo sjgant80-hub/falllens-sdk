@@ -1,0 +1,35 @@
+{
+  "name": "@ai-native-solutions/falllens-sdk",
+  "version": "1.0.0",
+  "description": "FallLens SDK — peer-relay URL viewer primitives: content-addressed cache, Ed25519 signing, CID verification, blocklist/rate/size policy.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node src/smoke.js"
+  },
+  "keywords": [
+    "falllens",
+    "peer-relay",
+    "content-addressed",
+    "cid",
+    "ed25519",
+    "sovereign",
+    "url-viewer",
+    "ai-native-solutions"
+  ],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/falllens-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/falllens-sdk/",
+  "publishConfig": { "access": "public" },
+  "engines": {
+    "node": ">=18"
+  }
+}
